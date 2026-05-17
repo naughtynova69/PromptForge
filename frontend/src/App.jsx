@@ -206,7 +206,7 @@ function App() {
     setResponse('');
     try {
       const client = new OpenAI({
-        baseURL: `${window.location.origin}/nvidia-api/v1`,
+        baseURL: "https://integrate.api.nvidia.com/v1",
         apiKey: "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",
         dangerouslyAllowBrowser: true
       });
